@@ -9,7 +9,7 @@
 **4. Programação e IA:**
 
 
-**5. Segurança da Informação:**
+[Segurança da Informação](https://github.com/celmarfs/cursos/wiki/Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
 
 **STF:**
 
