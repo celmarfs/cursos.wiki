@@ -8,7 +8,7 @@
 
 [4. Programação e IA](https://github.com/celmarfs/cursos/wiki/4.-Programa%C3%A7%C3%A3o-e-IA)
 
-[Segurança da Informação](https://github.com/celmarfs/cursos/wiki/Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
+[5. Segurança da Informação](https://github.com/celmarfs/cursos/wiki/Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
 
 
 
