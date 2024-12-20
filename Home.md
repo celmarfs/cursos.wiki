@@ -11,13 +11,13 @@
 
 **5. Segurança da Informação:**
 
-** STF:**
+**STF:**
 
 
-** Senac:**
+**Senac:**
 
 
-** Enap:**
+**Enap:**
 * https://www.escolavirtual.gov.br/curso/491
 * https://www.escolavirtual.gov.br/curso/529
 * https://www.escolavirtual.gov.br/curso/603
