@@ -17,7 +17,7 @@
 **Senac:**
 
 
-**Enap:**
+[ENAP](https://github.com/celmarfs/cursos/wiki/Seguran%C3%A7a-da-Informa%C3%A7%C3%A3o)
 * https://www.escolavirtual.gov.br/curso/491
 * https://www.escolavirtual.gov.br/curso/529
 * https://www.escolavirtual.gov.br/curso/603
