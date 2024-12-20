@@ -6,15 +6,15 @@
 
 **3. Cloud**
 
-**4. Programação e IA**
+**4. Programação e IA:**
 
 
 **Segurança da Informação:**
 
-*** STF   -> **
+*** STF:**
 
 
-*** Senac -> **
+*** Senac:**
 
 
 *** Enap:**
